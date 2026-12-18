@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="380" viewBox="0 0 1500 380" role="img" aria-labelledby="title desc">
+  <title id="title">Priyanshu Kumar</title>
+  <desc id="desc">Software Development, Cybersecurity and Computer Networking</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10172a"/>
+      <stop offset="52%" stop-color="#123b58"/>
+      <stop offset="100%" stop-color="#38245f"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#b7d8ff" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1500" height="380" rx="26" fill="url(#bg)"/>
+  <rect width="1500" height="380" rx="26" fill="url(#grid)"/>
+  <circle cx="1300" cy="70" r="210" fill="#38bdf8" opacity=".08"/>
+  <circle cx="1400" cy="330" r="240" fill="#a78bfa" opacity=".10"/>
+  <g fill="none" stroke="url(#accent)" stroke-width="3" opacity=".7">
+    <path d="M1110 100L1240 165L1360 95L1430 190L1300 275L1160 245Z"/>
+    <path d="M1240 165L1300 275M1360 95L1300 275M1110 100L1160 245"/>
+    <circle cx="1110" cy="100" r="9" fill="#38bdf8"/>
+    <circle cx="1240" cy="165" r="9" fill="#38bdf8"/>
+    <circle cx="1360" cy="95" r="9" fill="#a78bfa"/>
+    <circle cx="1430" cy="190" r="9" fill="#a78bfa"/>
+    <circle cx="1300" cy="275" r="9" fill="#38bdf8"/>
+    <circle cx="1160" cy="245" r="9" fill="#a78bfa"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="105" y="155" fill="#ffffff" font-size="64" font-weight="700">Priyanshu Kumar</text>
+    <rect x="108" y="184" width="150" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="105" y="238" fill="#dbeafe" font-size="29" font-weight="600">Software Development</text>
+    <text x="105" y="282" fill="#c4b5fd" font-size="25">Cybersecurity  •  Computer Networking</text>
+    <text x="105" y="330" fill="#a8b8cf" font-size="17" letter-spacing="2">JAVA  /  REACT  /  SPRING BOOT</text>
+  </g>
+</svg>
