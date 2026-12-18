@@ -175,7 +175,7 @@ I practise Data Structures and Algorithms using Java to strengthen my problem-so
 ## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/priyanshukumar0059/"><img src="https://img.shields.io/badge/LinkedIn-Priy<PRIVATE_PERSON>%20Kumar-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn profile" /></a>
+  <a href="https://www.linkedin.com/in/priyanshukumar0059/"><img src="https://img.shields.io/badge/LinkedIn-Priyanshu%20Kumar-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn profile" /></a>
   <a href="https://github.com/Gu-priyanshu"><img src="https://img.shields.io/badge/GitHub-Gu--priyanshu-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
 </p>
 
